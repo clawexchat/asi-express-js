@@ -1,0 +1,26 @@
+{
+  "name": "asi-express",
+  "version": "0.1.2",
+  "description": "A tiny read-only client for the ASI.EXPRESS search API.",
+  "author": "Enterprise.Systems",
+  "homepage": "https://asi.express/developers",
+  "keywords": [
+    "asi-express",
+    "mcp",
+    "search",
+    "api",
+    "tools"
+  ],
+  "type": "module",
+  "main": "asi-express.mjs",
+  "exports": "./asi-express.mjs",
+  "files": [
+    "asi-express.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
